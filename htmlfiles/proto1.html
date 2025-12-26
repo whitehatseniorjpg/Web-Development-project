@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Indian Culture & Heritage Explorer</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background: #fff8e1;
+    color: #3e2723;
+  }
+  header {
+    background: #d84315;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+  }
+  nav {
+    margin: 1rem auto;
+    text-align: center;
+  }
+  nav button {
+    background: #ff7043;
+    border: none;
+    margin: 0 0.5rem;
+    padding: 0.75rem 1.25rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    color: white;
+  }
+  nav button.active {
+    background: #bf360c;
+  }
+  main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+  }
+  section {
+    display: none;
+  }
+  section.active {
+    display: block;
+  }
+  h2 {
+    color: #d84315;
+  }
+  .virtual-tour {
+    margin-top: 1rem;
+  }
+  iframe {
+    width: 100%;
+    height: 400px;
+    border: 3px solid #d84315;
+    border-radius: 8px;
+  }
+  .faq {
+    margin-top: 1rem;
+  }
+  .faq label {
+    display: block;
+    margin-top: 0.5rem;
+    font-weight: bold;
+  }
+  .faq input, .faq textarea {
+    width: 100%;
+    padding: 0.5rem;
+    margin-top: 0.25rem;
+    border: 2px solid #d84315;
+    border-radius: 5px;
+  }
+  .faq button {
+    margin-top: 0.75rem;
+    background: #d84315;
+    color: white;
+    padding: 0.5rem 1rem;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+  }
+  .faq .response {
+    margin-top: 1rem;
+    padding: 0.75rem;
+    background: #ffccbc;
+    border-radius: 5px;
+  }
+  textarea {
+    resize: vertical;
+  }
+  .content-list {
+    margin-top: 1rem;
+  }
+  .content-list ul {
+    padding-left: 1.5rem;
+  }
+  .content-list li {
+    margin: 0.4rem 0;
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Indian Culture & Heritage Explorer</h1>
+  <p>Learn and Explore Indian Culture, Historical Places, and Famous Monuments</p>
+</header>
+
+<nav>
+  <button id="btn-enthusiast" class="active">Cultural Enthusiast</button>
+  <button id="btn-creator">Content Creator</button>
+  <button id="btn-tourguide">Tour Guide</button>
+  <button id="btn-admin">Admin</button>
+</nav>
+
+<main>
+  <!-- Cultural Enthusiast -->
+  <section id="enthusiast-section" class="active">
+    <h2>Explore Indian Culture & Heritage</h2>
+    <div class="content-list">
+      <h3>Famous Monuments & Historical Sites</h3>
+      <ul>
+        <li>Taj Mahal, Agra</li>
+        <li>Qutub Minar, Delhi</li>
+        <li>Red Fort, Delhi</li>
+        <li>Hampi Ruins, Karnataka</li>
+        <li>Golden Temple, Amritsar</li>
+      </ul>
+    </div>
+    <div class="virtual-tour">
+      <h3>Virtual Tour: Taj Mahal</h3>
+      <iframe src="https://www.google.com/maps/embed?pb=!4v1612063825414!6m8!1m7!1sCAoSLEFGMVFpcE9zZVFQUVdzb0tFb3BFdFM1bEZXMmhHcHJGUmFZSmxQMnVodWZU!2m2!1d27.175015!2d78.042155!3f0!4f0!5f0.7820865974627469" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <!-- Content Creator -->
+  <section id="creator-section">
+    <h2>Content Creator Dashboard</h2>
+    <p>Add or update educational content related to Indian culture and heritage.</p>
+    <textarea id="content-input" rows="6" placeholder="Write new content or update existing..."></textarea>
+    <br/>
+    <button id="btn-save-content">Save Content</button>
+    <div id="content-status" style="margin-top:15px; color:green;"></div>
+  </section>
+
+  <!-- Tour Guide -->
+  <section id="tourguide-section">
+    <h2>Tour Guide Assistance</h2>
+    <p>Provide insights and answer visitors' questions during virtual tours.</p>
+    <div class="faq">
+      <label for="user-question">Ask a question about Indian culture or monuments:</label>
+      <input type="text" id="user-question" placeholder="Type your question here..." />
+      <button id="btn-ask">Ask</button>
+      <div id="answer-response" class="response" style="display:none;"></div>
+    </div>
+  </section>
+
+  <!-- Admin -->
+  <section id="admin-section">
+    <h2>Admin Panel</h2>
+    <p>Manage content and user interactions. Verify and edit content below:</p>
+    <div id="admin-contents">
+      <p>No new content submissions.</p>
+    </div>
+  </section>
+</main>
+
+<script>
+  // Role switching
+  const buttons = {
+    enthusiast: document.getElementById('btn-enthusiast'),
+    creator: document.getElementById('btn-creator'),
+    tourguide: document.getElementById('btn-tourguide'),
+    admin: document.getElementById('btn-admin'),
+  };
+  const sections = {
+    enthusiast: document.getElementById('enthusiast-section'),
+    creator: document.getElementById('creator-section'),
+    tourguide: document.getElementById('tourguide-section'),
+    admin: document.getElementById('admin-section'),
+  };
+
+  function setActiveRole(role) {
+    for (const key in buttons) {
+      if (key === role) {
+        buttons[key].classList.add('active');
+        sections[key].classList.add('active');
+      } else {
+        buttons[key].classList.remove('active');
+        sections[key].classList.remove('active');
+      }
+    }
+  }
+
+  buttons.enthusiast.onclick = () => setActiveRole('enthusiast');
+  buttons.creator.onclick = () => setActiveRole('creator');
+  buttons.tourguide.onclick = () => setActiveRole('tourguide');
+  buttons.admin.onclick = () => setActiveRole('admin');
+
+  // Content creator save simulation
+  const contentInput = document.getElementById('content-input');
+  const saveBtn = document.getElementById('btn-save-content');
+  const contentStatus = document.getElementById('content-status');
+  const adminContents = document.getElementById('admin-contents');
+
+  saveBtn.addEventListener('click', () => {
+    const content = contentInput.value.trim();
+    if (content.length < 10) {
+      alert('Please enter at least 10 characters of content.');
+      return;
+    }
+    // Simulate sending content to admin for verification
+    const p = document.createElement('p');
+    p.textContent = content;
+    adminContents.innerHTML = '';
+    adminContents.appendChild(p);
+    contentStatus.textContent = 'Content sent to admin for review.';
+    contentInput.value = '';
+  });
+
+  // Tour guide Q&A simulation
+  const askBtn = document.getElementById('btn-ask');
+  const userQuestion = document.getElementById('user-question');
+  const answerResponse = document.getElementById('answer-response');
+
+  const faqAnswers = {
+    'taj mahal': 'The Taj Mahal, located in Agra, is a UNESCO World Heritage site and was built by Emperor Shah Jahan in memory of his wife Mumtaz Mahal.',
+    'qutub minar': 'Qutub Minar is a 73-meter tall minaret in Delhi built in the early 13th century. It is the tallest brick minaret in the world.',
+    'red fort': 'Red Fort, also known as Lal Qila, is a historic fort in Delhi that served as the main residence of the Mughal emperors.',
+    'golden temple': 'The Golden Temple, or Harmandir Sahib, is the holiest gurdwara of Sikhism, located in Amritsar, Punjab.',
+    'hampi': 'Hampi is a UNESCO World Heritage Site with ruins from the Vijayanagara Empire located in Karnataka.'
+  };
+
+  askBtn.addEventListener('click', () => {
+    const question = userQuestion.value.toLowerCase();
+    let found = false;
+    for (const key in faqAnswers) {
+      if (question.includes(key)) {
+        answerResponse.style.display = 'block';
+        answerResponse.textContent = faqAnswers[key];
+        found = true;
+        break;
+      }
+    }
+    if (!found) {
+      answerResponse.style.display = 'block';
+      answerResponse.textContent = "Sorry, I don't have information on that question yet.";
+    }
+    userQuestion.value = '';
+  });
+</script>
+</body>
+</html>

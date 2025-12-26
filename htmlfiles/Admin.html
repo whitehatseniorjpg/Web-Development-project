@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | Incredible India</title>
+  <link rel="stylesheet" href="../cssfiles/Admin.css">
+  <script src="../jsfiles/Session.js" defer></script>
+</head>
+
+<body>
+
+
+  <div class="top-nav">
+    <nav>
+      <ul>
+        <li><a href="../htmlfiles/Homepage.html">Homepage</a></li>
+        <li><a href="../htmlfiles/Admin.html">Admin</a></li>
+        <li><a href="../htmlfiles/Login.html">Login</a></li>
+        <li><a href="../htmlfiles/Contact.html">Contact</a></li>
+        <li><a href="../htmlfiles/Tourguide.html">Tourguide</a></li>
+        <li><a href="../htmlfiles/Culture.html">Culture</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <h1>Admin Dashboard</h1>
+    <p>Manage content, users, and cultural data for the Incredible India Web App.</p>
+  </header>
+
+  <!-- Sidebar Navigation -->
+  <aside class="sidebar">
+    <h2>Menu</h2>
+    <ul>
+      <li><a href="../htmlfiles/Homepage.html">🏠 Home</a></li>
+      <li><a href="#">📜 Manage Monuments</a></li>
+      <li><a href="#">🎭 Cultural Content</a></li>
+      <li><a href="../htmlfiles/Tourguide.html">🧭 Virtual Tours</a></li>
+      <li><a href="#">👥 Manage Users</a></li>
+      <li><a href="../htmlfiles/Contact.html">📩 Feedback</a></li>
+      <li><a href="../htmlfiles/Login.html">🚪Login</a></li>
+    </ul>
+  </aside>
+
+  <!-- Main Content Area -->
+  <main class="content">
+
+    <!-- Overview Section -->
+    <section class="overview">
+      <h2>Admin Overview</h2>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3>Monuments</h3>
+          <p>12 Active</p>
+        </div>
+        <div class="stat-card">
+          <h3>Cultural Articles</h3>
+          <p>25 Published</p>
+        </div>
+        <div class="stat-card">
+          <h3>Registered Users</h3>
+          <p>180+</p>
+        </div>
+        <div class="stat-card">
+          <h3>Pending Reviews</h3>
+          <p>3</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Manage Monuments -->
+    <section class="manage">
+      <h2>Manage Monuments</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Monument Name</th>
+            <th>Location</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Taj Mahal</td>
+            <td>Agra, Uttar Pradesh</td>
+            <td>Approved</td>
+            <td>
+              <button>Edit</button>
+              <button class="delete">Delete</button>
+            </td>
+          </tr>
+          <tr>
+            <td>Qutub Minar</td>
+            <td>Delhi</td>
+            <td>Approved</td>
+            <td>
+              <button>Edit</button>
+              <button class="delete">Delete</button>
+            </td>
+          </tr>
+          <tr>
+            <td>Konark Sun Temple</td>
+            <td>Odisha</td>
+            <td>Pending Review</td>
+            <td>
+              <button>Approve</button>
+              <button class="delete">Reject</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- User Management -->
+    <section class="manage">
+      <h2>Manage Users & Roles</h2>
+      <div class="user-grid">
+        <div class="user-card">
+          <h3>Admin</h3>
+          <p>Full access to content and settings.</p>
+        </div>
+        <div class="user-card">
+          <h3>Content Creator</h3>
+          <p>Can create and edit cultural and monument information.</p>
+        </div>
+        <div class="user-card">
+          <h3>Tour Guide</h3>
+          <p>Handles virtual tours and user queries.</p>
+        </div>
+        <div class="user-card">
+          <h3>Cultural Enthusiast</h3>
+          <p>Explores content and participates in discussions.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Incredible India | Admin Portal</p>
+  </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Heritage Explorer</title>
+    <link rel="stylesheet" href="homepage.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>Indian Culture & Heritage</h1>
+            <button id="menuBtn" class="menu-btn">☰</button>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search monuments...">
+            </div>
+        </header>
+
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar" id="sidebar">
+            <ul>
+                <li><a href="#home" data-role="enthusiast">Home - Explore Heritage</a></li>
+                <li><a href="#tour" data-role="enthusiast">Virtual Tours</a></li>
+                <li><a href="#discuss" data-role="enthusiast">Discussions</a></li>
+                <li><a href="#admin" data-role="admin">Admin Panel</a></li>
+                <li><a href="#create" data-role="creator">Content Creation</a></li>
+                <li><a href="#guide" data-role="guide">Tour Guide</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main" id="mainContent">
+            <!-- Home Section -->
+            <section id="home" class="section">
+                <h2>Welcome to Indian Heritage</h2>
+                <p>Discover India's rich culture, influenced by Hinduism, Buddhism, and diverse traditions spanning millennia.</p>
+                <div class="cards">
+                    <div class="card" data-site="taj">
+                        <img src="https://via.placeholder.com/300x200?text=Taj+Mahal" alt="Taj Mahal">
+                        <h3>Taj Mahal</h3>
+                        <p>A UNESCO site in Agra, symbol of Mughal love, built by Shah Jahan.</p>
+                    </div>
+                    <div class="card" data-site="hawa">
+                        <img src="https://via.placeholder.com/300x200?text=Hawa+Mahal" alt="Hawa Mahal">
+                        <h3>Hawa Mahal</h3>
+                        <p>Jaipur's Palace of Winds, with 953 windows for royal women to view streets.</p>
+                    </div>
+                    <div class="card" data-site="ajanta">
+                        <img src="https://via.placeholder.com/300x200?text=Ajanta+Caves" alt="Ajanta Caves">
+                        <h3>Ajanta Caves</h3>
+                        <p>Ancient Buddhist rock-cut caves with frescoes from 2nd century BCE.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Virtual Tour Section -->
+            <section id="tour" class="section hidden">
+                <h2>Interactive Virtual Tour</h2>
+                <div id="tourViewer" class="tour-viewer">
+                    <p>Click cards to start a simulated 360° tour of the site.</p>
+                    <button id="startTour">Start Tour</button>
+                </div>
+            </section>
+
+            <!-- Discussion Section -->
+            <section id="discuss" class="section hidden">
+                <h2>Cultural Discussions</h2>
+                <div class="discussion">
+                    <textarea id="commentBox" placeholder="Share your thoughts on Indian heritage..."></textarea>
+                    <button id="postComment">Post</button>
+                    <ul id="commentsList"></ul>
+                </div>
+            </section>
+
+            <!-- Admin Panel Section -->
+            <section id="admin" class="section hidden">
+                <h2>Admin Management</h2>
+                <div class="admin-panel">
+                    <input type="text" id="siteName" placeholder="Site Name">
+                    <input type="text" id="siteDesc" placeholder="Description">
+                    <button id="addSite">Add Monument</button>
+                    <ul id="adminList"></ul>
+                </div>
+            </section>
+
+            <!-- Content Creator Section -->
+            <section id="create" class="section hidden">
+                <h2>Update Content</h2>
+                <div class="creator-panel">
+                    <button id="updateTour">Update Virtual Tour</button>
+                    <p>Manage educational content and features.</p>
+                </div>
+            </section>
+
+            <!-- Tour Guide Section -->
+            <section id="guide" class="section hidden">
+                <h2>Tour Guide Insights</h2>
+                <div class="guide-panel">
+                    <p>Ask questions about sites like Fatehpur Sikri or Ellora Caves.</p>
+                    <input type="text" id="queryInput" placeholder="Ask a question...">
+                    <button id="submitQuery">Submit</button>
+                    <div id="guideResponse"></div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="homepage.js"></script>
+</body>
+</html>

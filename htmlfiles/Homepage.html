@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Heritage and Culture</title>
+    <link rel="stylesheet" type="text/css" href="../cssfiles/Homepage.css">
+    <script src="../jsfiles/Session.js" defer></script>
+    <script src="../jsfiles/Homepage.js" defer></script>
+</head>
+
+<body>
+
+    <div class="header">
+        <nav>
+            <ul>
+                <li><a href="../htmlfiles/Homepage.html">Homepage</a></li>
+                <li><a href="../htmlfiles/Admin.html">Admin</a></li>
+                <li><a href="../htmlfiles/Login.html">Login</a></li>
+                <li><a href="../htmlfiles/Contact.html">Contact</a></li>
+                <li><a href="../htmlfiles/Tourguide.html">Tourguide</a></li>
+                <li><a href="../htmlfiles/Culture.html">Culture</a></li>
+                <li class="theme-toggle-container">
+                    <button id="theme-toggle" class="theme-toggle" title="Switch to Dark Mode">🌙</button>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="search-container">
+        <div class="search-wrapper">
+            <input type="text" id="search-input" class="search-input"
+                placeholder="🔍 Search monuments by name or description...">
+            <button id="clear-search" class="clear-btn" onclick="clearSearch()" title="Clear search">✕</button>
+        </div>
+    </div>
+
+    <div class="main">
+        <div class="gallery-container">
+
+            <div class="Product" onclick="window.location.href='../htmlfiles/Tourguide.html#taj-mahal'">
+                <h3>Taj Mahal, Agra</h3>
+                <img src="../images/image1.jpg" alt="Taj Mahal">
+                <p>A symbol of eternal love built by Mughal Emperor Shah Jahan. A UNESCO World Heritage Site
+                    representing Mughal architectural elegance.</p>
+            </div>
+
+            <div class="Product" onclick="window.location.href='../htmlfiles/Tourguide.html#konark-sun-temple'">
+                <h3>Konark Sun Temple, Odisha</h3>
+                <img src="../images/image2.jpg" alt="Konark Sun Temple">
+                <p>13th-century stone chariot temple dedicated to the Sun God. Renowned for advanced craftsmanship and
+                    intricate carvings.</p>
+            </div>
+
+            <div class="Product" onclick="window.location.href='../htmlfiles/Tourguide.html#hampi'">
+                <h3>Hampi, Karnataka</h3>
+                <img src="../images/image3.jpg" alt="Hampi">
+                <p>Ancient Vijayanagara capital with stone temples, monuments, and chariots. Its ruins create an
+                    unforgettable historic landscape.</p>
+            </div>
+
+            <div class="Product" onclick="window.location.href='../htmlfiles/Tourguide.html#red-fort'">
+                <h3>Red Fort, Delhi</h3>
+                <img src="../images/image4.jpg" alt="Red Fort">
+                <p>Magnificent red sandstone fort built by Shah Jahan. A powerful symbol of Mughal legacy and Indian
+                    independence.</p>
+            </div>
+
+            <div class="Product" onclick="window.location.href='../htmlfiles/Tourguide.html#khajuraho-temples'">
+                <h3>Khajuraho Temples, Madhya Pradesh</h3>
+                <img src="../images/image5.jpg" alt="Khajuraho Temples">
+                <p>Famous for breathtaking stone sculptures depicting life, emotions, and spiritual art forms.</p>
+            </div>
+
+            <div class="Product" onclick="window.location.href='../htmlfiles/Tourguide.html#amer-fort'">
+                <h3>Amer Fort, Jaipur, Rajasthan</h3>
+                <img src="../images/image6.jpg" alt="Amer Fort">
+                <p>Hilltop fort known for Rajput architecture, mirror halls, and stunning city views.</p>
+            </div>
+
+            <div class="Product" onclick="window.location.href='../htmlfiles/Tourguide.html#qutub-minar'">
+                <h3>Qutub Minar, Delhi</h3>
+                <img src="../images/image7.jpg" alt="Qutub Minar">
+                <p>Tallest brick minaret in India built in the 12th century, showcasing Indo-Islamic architecture.</p>
+            </div>
+
+            <div class="Product" onclick="window.location.href='../htmlfiles/Tourguide.html#sanchi-stupa'">
+                <h3>Sanchi Stupa, Madhya Pradesh</h3>
+                <img src="../images/image8.jpg" alt="Sanchi Stupa">
+                <p>One of the oldest Buddhist monuments built by Ashoka symbolizing peace and enlightenment.</p>
+            </div>
+
+            <div class="Product" onclick="window.location.href='../htmlfiles/Tourguide.html#ellora-caves'">
+                <h3>Ellora Caves, Maharashtra</h3>
+                <img src="../images/image9.jpg" alt="Ellora Caves">
+                <p>Rock-cut temples representing Hindu, Buddhist, and Jain art. Kailasa Temple is carved from a single
+                    rock.</p>
+            </div>
+
+            <div class="Product" onclick="window.location.href='../htmlfiles/Tourguide.html#fatehpur-sikri'">
+                <h3>Fatehpur Sikri, Uttar Pradesh</h3>
+                <img src="../images/image10.jpg" alt="Fatehpur Sikri">
+                <p>A historic Mughal city built by Emperor Akbar known for architectural harmony and cultural heritage.
+                </p>
+            </div>
+
+            <div class="Product" onclick="window.location.href='../htmlfiles/Tourguide.html#gateway-of-india'">
+                <h3>Gateway of India, Mumbai</h3>
+                <img src="../images/image11.jpg" alt="Gateway of India">
+                <p>Iconic arch monument built during the British Raj in Mumbai. A symbol of India's colonial history and
+                    architectural grandeur.</p>
+            </div>
+
+            <div class="Product" onclick="window.location.href='../htmlfiles/Tourguide.html#hawa-mahal'">
+                <h3>Hawa Mahal, Jaipur</h3>
+                <img src="../images/image12.jpg" alt="Hawa Mahal">
+                <p>Palace of Winds with 953 windows, built for royal ladies to observe street festivals. A masterpiece
+                    of Rajput architecture.</p>
+            </div>
+
+            <div class="Product" onclick="window.location.href='../htmlfiles/Tourguide.html#mysore-palace'">
+                <h3>Mysore Palace, Karnataka</h3>
+                <img src="../images/image13.jpg" alt="Mysore Palace">
+                <p>Grand royal residence with Indo-Saracenic architecture. Illuminated with 100,000 lights during
+                    festivals.</p>
+            </div>
+
+            <div class="Product" onclick="window.location.href='../htmlfiles/Tourguide.html#victoria-memorial'">
+                <h3>Victoria Memorial, Kolkata</h3>
+                <img src="../images/image14.jpg" alt="Victoria Memorial">
+                <p>Majestic marble building dedicated to Queen Victoria. Houses museum with rare artifacts and
+                    paintings.</p>
+            </div>
+
+            <div class="Product" onclick="window.location.href='../htmlfiles/Tourguide.html#ajanta-caves'">
+                <h3>Ajanta Caves, Maharashtra</h3>
+                <img src="../images/image15.jpg" alt="Ajanta Caves">
+                <p>Ancient Buddhist rock-cut caves with exquisite paintings and sculptures. UNESCO World Heritage Site
+                    dating back to 2nd century BCE.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>&copy; Indian Heritage and Culture</p>
+    </div>
+
+</body>
+
+</html>
